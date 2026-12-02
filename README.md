@@ -18,6 +18,8 @@ Limitations:
 
 ### Running and using the script
 Running for the first time:
+Open the folder containing the script in nautilus, right click and pick "Open in Console".
+Then type:
 ```python3 color-mode-switcher.py```
 
 After that a GTK4 window will appear. All of your connected monitors should be there. For monitors that support wide color gamuts, change the mode to "Wide gamut, sRGB shown correctly (sdr-native)" via the dropdown.
